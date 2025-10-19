@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALGO BOT V2.0 — Login</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --accent:#6ee7b7;
+      --accent2:#7c3aed;
+      --muted:#9aa4b2;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Segoe UI,Roboto,sans-serif;}
+    body{
+      min-height:100vh;
+      background:linear-gradient(180deg,#071021,#081427);
+      color:#e6eef6;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+    }
+    .container{
+      width:90%;
+      max-width:420px;
+      background:rgba(255,255,255,0.05);
+      padding:2rem;
+      border-radius:20px;
+      box-shadow:0 10px 40px rgba(0,0,0,0.4);
+      text-align:center;
+      position:relative;
+    }
+    .container::before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      border-radius:22px;
+      padding:2px;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+              mask-composite: exclude;
+      pointer-events:none;
+    }
+    h1{
+      font-size:2rem;
+      margin-bottom:.5rem;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      -webkit-background-clip:text;
+      color:transparent;
+      font-weight:800;
+    }
+    p{color:var(--muted);font-size:.9rem;margin-bottom:1.5rem;}
+    input{
+      width:100%;
+      padding:.8rem 1rem;
+      border-radius:10px;
+      border:none;
+      background:rgba(255,255,255,0.1);
+      color:#fff;
+      margin-bottom:1rem;
+      outline:none;
+    }
+    button{
+      width:100%;
+      padding:.8rem;
+      border:none;
+      border-radius:10px;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      color:#06101a;
+      font-weight:700;
+      cursor:pointer;
+      transition:transform .2s ease;
+    }
+    button:hover{transform:scale(1.02);}
+    .footer{
+      margin-top:1rem;
+      font-size:.8rem;
+      color:var(--muted);
+    }
+    .glow{
+      position:absolute;
+      top:-80px;
+      right:-80px;
+      width:200px;
+      height:200px;
+      background:radial-gradient(circle,var(--accent2)40%,transparent);
+      opacity:0.3;
+      filter:blur(50px);
+      animation:float 5s ease-in-out infinite alternate;
+    }
+    @keyframes float{
+      from{transform:translateY(0);}
+      to{transform:translateY(20px);}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="glow"></div>
+    <h1>ALGO BOT V2.0</h1>
+    <p>Smart Signals • Trade Responsibly</p>
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <div class="footer">Demo UI • GitHub Pages Ready</div>
+  </div>
+
+  <script>
+    function login(){
+      alert("This is a demo login UI only.\nConnect Python backend later!");
+    }
+  </script>
+</body>
+</html>
